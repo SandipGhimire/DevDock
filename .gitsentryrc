@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "pre-commit": {
+      "commands": [
+        "npm run format",
+        "npm run lint:fix",
+        "npm run build"
+      ],
+      "options": {
+        "parallel": false,
+        "failFast": true,
+        "verbose": false
+      }
+    }
+  }
+}
